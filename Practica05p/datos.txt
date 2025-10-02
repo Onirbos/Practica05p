@@ -1,0 +1,7 @@
+Nombres: Rebeca
+Apellidos: Sobrino
+Edad: 19 anos
+Estatura: 1.60 cm
+Telefono: 9612398567
+Genero: Mujer
+
